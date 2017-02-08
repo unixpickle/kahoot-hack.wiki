@@ -11,7 +11,7 @@ After you installed Go, you have to install the Gorilla Websocket. Do it this wa
   
 ## Now we're talking  
 We are going to install the kahoot-hack. Typing in the following: `go get github.com/unixpickle/kahoot-hack` **will not work**, because there are no installation files in that directory. So we have to do it manually.  
-Go to [github.com/unixpickle/kahoot-hack](github.com/unixpickle/kahoot-hack) in your favourite browser, and click on **Donwload ZIP**.  
+Go to [github.com/unixpickle/kahoot-hack](http://github.com/unixpickle/kahoot-hack) in your favourite browser, and click on **Donwload ZIP**.  
 
 ![Pic #1](http://i.imgur.com/dpCMZmR.png)  
 
