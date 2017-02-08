@@ -3,7 +3,7 @@ Allright,
 I saw many people wondering how this hack works. If you are a noob, and just want to mess up with your teacher, you should follow this noob-guide.  
 
 ## First things first  
-Before you can "hack", you have to install the programming language called Go. Download it from [here](golang.org).  
+Before you can "hack", you have to install the programming language called Go. Download it from [here](http://golang.org).  
 After you installed Go, you have to install the Gorilla Websocket. Do it this way:  
   
 1. Open the Commandprompt. (Windows key + R, then type CMD and hit ENTER)  
